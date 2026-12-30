@@ -4,6 +4,10 @@
 ## Project Overview
 An interactive HR Analytics dashboard developed using Microsoft Power BI to analyze employee demographics, workforce distribution, and historical hiring trends.
 
+## Dashboard Preview
+
+![HR Analytics Dashboard](Dashboard.png)
+
 ## Tools & Technologies
 - Microsoft Power BI
 - Power Query
